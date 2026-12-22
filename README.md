@@ -8,11 +8,16 @@
 
 [English](#english) · [Español](#español)
 
+![WP Security Hardening Pro — Protección activa](docs/proteccion-activa.png)
+*Main screen ("Protección activa") — zero configuration required.*
+
 ---
 
 ## English
 
 **Install, activate, and forget.** **WP Security Hardening Pro** is a zero-config WordPress security and hardening plugin designed to block malicious requests, protect logins, harden uploads, and monitor file integrity from day one—without breaking your site or locking out legitimate visitors behind CDNs and proxies.
+
+> **Note:** No security plugin can guarantee 100% protection against every threat; always keep regular off-site backups before making changes.
 
 Aggressive or potentially breaking options remain disabled by default and are neatly organized under the **Advanced** tab.
 
@@ -100,6 +105,8 @@ This project is licensed under the **GNU General Public License v2.0 or later (`
 
 **Instalar, activar y olvidar.** **WP Security Hardening Pro** es un plugin de seguridad y endurecimiento para WordPress pensado para cortar accesos maliciosos, proteger el login y las subidas y vigilar la integridad de archivos desde el primer día, sin necesidad de configuración previa y sin bloquear tu web tras un CDN o proxy.
 
+> **Aviso:** Ningún plugin de seguridad promete protección total; mantén siempre copias de seguridad periódicas antes de realizar cambios.
+
 Las opciones delicadas o potencialmente conflictivas vienen **desactivadas por defecto** y todo lo técnico está ordenado en la pestaña **Avanzado**.
 
 ### Características principales
@@ -165,3 +172,7 @@ Para soporte, actualizaciones y más recursos de WordPress, visita **[meridianse
 ### Licencia
 
 Este proyecto se distribuye bajo la licencia **GNU General Public License v2.0 or later (`GPL-2.0-or-later`)**. Consulta el archivo [`LICENSE`](LICENSE) para más detalles.
+
+---
+
+**Francesc Galimany** · [meridianset.com](https://meridianset.com) · 657 833 081
